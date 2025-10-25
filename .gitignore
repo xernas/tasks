@@ -1,0 +1,12 @@
+*.exe
+*.json
+*.out
+*.dll
+*.so
+.vscode/
+.idea/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+vendor/
